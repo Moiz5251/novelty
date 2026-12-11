@@ -1,0 +1,28 @@
+{
+  "name": "novelty-kitchen",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Moiz5251/novelty.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Moiz5251/novelty/issues"
+  },
+  "homepage": "https://github.com/Moiz5251/novelty#readme",
+  "dependencies": {
+    "lucide-react": "^1.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "private": true
+}

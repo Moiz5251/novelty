@@ -1,0 +1,74 @@
+[
+  {
+    "id": 5361,
+    "name": "Electric Hot Plate",
+    "category": "Cooking",
+    "summary": "4 kW · Thermostat control",
+    "price": 5500,
+    "regular": 5500,
+    "url": "https://www.noveltykitchen.in/product/commercial-4kw-electric-hot-plate-with-thermostat-control/"
+  },
+  {
+    "id": 5341,
+    "name": "Double Cooking Range",
+    "category": "Cooking",
+    "summary": "Stainless steel · Under shelf",
+    "price": 17753,
+    "regular": 18605,
+    "url": "https://www.noveltykitchen.in/product/stainless-steel-double-cooking-range-with-under-shelf/"
+  },
+  {
+    "id": 5343,
+    "name": "Commercial Mixer Grinder",
+    "category": "Food Prep",
+    "summary": "Grind spices, lentils and more",
+    "price": 22000,
+    "regular": 22600,
+    "url": "https://www.noveltykitchen.in/product/commercial-mixer-masala-grinder-gravy-machine-dal-grinder-ginger-garlic/"
+  },
+  {
+    "id": 5335,
+    "name": "Buffalo Countertop Fryer",
+    "category": "Cooking",
+    "summary": "8 L · Built-in timer",
+    "price": 20325,
+    "regular": 22696,
+    "url": "https://www.noveltykitchen.in/product/buffalo-countertop-electric-fryer-with-timer-8ltr/"
+  },
+  {
+    "id": 5338,
+    "name": "Commercial Vegetable Chopper",
+    "category": "Food Prep",
+    "summary": "100 W · 3 stainless steel blades",
+    "price": 40100,
+    "regular": 40225,
+    "url": "https://www.noveltykitchen.in/product/multifunctional-vegetable-chopper-100w-commercial-food-processor-with-3-stainless-steel-blades/"
+  },
+  {
+    "id": 5328,
+    "name": "Square Pan Support",
+    "category": "Accessories",
+    "summary": "Stainless steel · For LPG stoves",
+    "price": 380,
+    "regular": 380,
+    "url": "https://www.noveltykitchen.in/product/stainless-steel-square-pan-support-for-lpg-stove/"
+  },
+  {
+    "id": 5326,
+    "name": "Gas Saver Burner Stand",
+    "category": "Accessories",
+    "summary": "Black finish",
+    "price": 250,
+    "regular": 250,
+    "url": "https://www.noveltykitchen.in/product/black-gas-saver-burner-stand/"
+  },
+  {
+    "id": 2050,
+    "name": "Gas Stove Accessories Kit",
+    "category": "Accessories",
+    "summary": "Stove maintenance essentials",
+    "price": 350,
+    "regular": 350,
+    "url": "https://www.noveltykitchen.in/product/gas-stove-accessories-kit/"
+  }
+]
